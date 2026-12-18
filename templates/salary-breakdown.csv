@@ -1,0 +1,16 @@
+item,value,basis_confirmed_or_estimate,conditions_or_assumptions,notes
+My fixed base floor (monthly),,,,Set before evaluating offers
+My fixed base target (monthly),,,,
+Offer: fixed base (monthly),,,,
+Offer: guaranteed allowances (monthly),,,,List conditions
+Guaranteed annual cash,,,,(base + unconditional allowances) x 12
+Variable bonus target (annual),,,,
+Variable realistic payout rate (%),,estimate,Historical data or assumption,
+Commission expected (annual),,estimate,Quota/ramp/clawback assumptions,
+Equity/tokens paper value,,estimate,Vesting/cliff/valuation basis,
+Equity/tokens planning value (discounted),,estimate,,
+Benefits cash-equivalent (annual),,,,Insurance/pension/leave
+Realistic annual cash,,,,Guaranteed + realistic variable
+Best-case annual cash,,,,Everything at target/max
+Employment structure,,,,Local entity / EOR / contractor; who bears tax & social costs
+First salary review,,,,"Date and criteria, in writing?"
